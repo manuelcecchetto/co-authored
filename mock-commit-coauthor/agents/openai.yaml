@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mock Commit Co-Author"
+  short_description: "Random mock co-author footers for commits"
+  default_prompt: "Use $mock-commit-coauthor to add a random mock Co-authored-by footer to my Git commits."

@@ -1,0 +1,402 @@
+# One provider per line.
+# Blank lines and lines starting with # are ignored.
+
+# Starter chaos
+OnlyFans
+Colgate
+Reese's
+Red Bull
+IKEA
+Costco
+Hot Pockets
+Velveeta
+Crocs
+Taco Bell
+Spirit Halloween
+White Claw
+Cinnabon
+Blockbuster
+Marlboro Rewards
+Build-A-Bear
+RadioShack
+Bic Pen
+Pringles
+Kleenex
+
+# European food and drink brands
+Aldi
+Lidl
+Tesco
+Sainsbury's
+Waitrose
+Marks & Spencer
+Pret A Manger
+Greggs
+Costa Coffee
+Twinings
+Cadbury
+Yorkshire Tea
+PG Tips
+Marmite
+Walkers Crisps
+Hobnobs
+Branston
+Haribo
+Ritter Sport
+Dr. Oetker
+Milka
+Toblerone
+Lindt
+Ricola
+Perrier
+Evian
+Orangina
+Kronenbourg 1664
+Veuve Clicquot
+Moet & Chandon
+Dom Perignon
+Bonduelle
+Maille
+Le Creuset
+Lavazza
+Illy
+Campari
+Aperol
+Barilla
+Mutti
+Nutella
+Ferrero Rocher
+Kinder Bueno
+Tic Tac
+Peroni
+San Pellegrino
+Parmalat
+Bialetti
+Martini
+De Cecco
+Chupa Chups
+Estrella Damm
+Freixenet
+Mahou
+Super Bock
+Sagres
+Delta Cafes
+Heineken
+Stella Artois
+Duvel
+Neuhaus
+Godiva
+Lotus Biscoff
+Leffe
+Jupiler
+Chimay
+Fazer
+Cloetta
+Absolut Vodka
+Carlsberg
+Tuborg
+Arla
+Guinness
+Kerrygold
+Baileys
+Jameson
+Tayto
+Flahavan's
+Nespresso
+Nestle
+Manner
+Julius Meinl
+Zotter
+Podravka
+Vegeta
+Kofola
+Pilsner Urquell
+Budvar
+Wedel
+Fage
+Ouzo 12
+Efes
+Borsec
+Ballymaloe
+Innocent Drinks
+Fortnum & Mason
+Cedevita
+Mon Cheri
+Kinder Surprise
+Rowntree's
+
+# European fashion, retail, home, and lifestyle brands
+Harrods
+Selfridges
+Boots
+Superdry
+Burberry
+Barbour
+Dr. Martens
+Clarks
+Ben Sherman
+Miele
+Bosch
+Siemens Home
+Birkenstock
+Puma
+Adidas
+Dior
+Louis Vuitton
+Hermes
+Chanel
+Lacoste
+Longchamp
+Petit Bateau
+Monoprix
+Leclerc
+Carrefour
+Auchan
+Decathlon
+Moncler
+Prada
+Gucci
+Fendi
+Versace
+Dolce & Gabbana
+Armani
+Benetton
+Alessi
+Zara
+Mango
+Loewe
+Desigual
+Camper
+Pull&Bear
+Bershka
+Massimo Dutti
+Stradivarius
+Zara Home
+Tous
+El Corte Ingles
+Mercadona
+Porcelanosa
+Vista Alegre
+Claus Porto
+Rituals
+HEMA
+G-Star Raw
+Jumbo
+Albert Heijn
+Delhaize
+Spa Reine
+Volvo
+H&M
+Marimekko
+Fiskars
+Moomin
+Tretorn
+Oatly
+Electrolux
+Husqvarna
+Lego
+Georg Jensen
+Ecco
+Pandora
+Jysk
+Vero Moda
+Helly Hansen
+Fjallraven
+Kone
+Skoda
+Reserved
+CCC Shoes
+Inglot
+Dacia
+Beko
+Rolex
+Omega
+Swatch
+Tissot
+Longines
+Tag Heuer
+Victorinox
+Bally
+Mammut
+Swarovski
+KTM
+Primark
+Josefinas
+Aigle
+C&A
+Etam
+Sephora
+Nivea
+Weleda
+Vichy
+L'Occitane
+Kiko Milano
+Sisley Paris
+Clarins
+Avene
+Caudalie
+Molton Brown
+Penhaligon's
+Brabantia
+Leifheit
+Karcher
+WMF
+Rosenthal
+Zwilling
+Smeg
+Gaggia
+DeLonghi
+La Marzocco
+Moleskine
+Smythson
+Brompton
+Raleigh
+Bianchi
+Pininfarina
+Rimowa
+Thule
+Nokian Tyres
+
+# European automotive, travel, and industrial brands
+Aston Martin
+Bentley
+Jaguar
+Land Rover
+Mini
+Renault
+Peugeot
+Citroen
+DS Automobiles
+Michelin
+Air France
+TGV InOui
+Fiat
+Alfa Romeo
+Maserati
+Lamborghini
+Vespa
+Ducati
+Pirelli
+Eataly
+Seat
+Cupra
+Iberia
+Aegean Airlines
+KLM
+Brussels Airlines
+SAS
+Norwegian Air
+Ryanair
+Lufthansa
+Eurowings
+Turkish Airlines
+Scania
+Saab
+Finnair
+Wizz Air
+easyJet
+Vueling
+Bugatti
+Eurostar
+
+# Famous people, definitely not AI companies
+David Beckham
+Gordon Ramsay
+Dua Lipa
+Adele
+Elton John
+Daniel Craig
+Emma Watson
+Rowan Atkinson
+Idris Elba
+Florence Pugh
+Phoebe Waller-Bridge
+Keira Knightley
+Harry Styles
+Benedict Cumberbatch
+Olivia Colman
+Cillian Murphy
+Saoirse Ronan
+Paul Mescal
+Hozier
+Bono
+Colin Farrell
+Niall Horan
+Liam Neeson
+Pierce Brosnan
+Pedro Almodovar
+Penelope Cruz
+Javier Bardem
+Antonio Banderas
+Rafael Nadal
+Carlos Alcaraz
+Fernando Alonso
+Roberto Baggio
+Gianluigi Buffon
+Andrea Bocelli
+Monica Bellucci
+Sophia Loren
+Roberto Benigni
+Gianluigi Donnarumma
+Jannik Sinner
+Tilda Swinton
+Annie Lennox
+Bjorn Borg
+Zlatan Ibrahimovic
+Werner Herzog
+Heidi Klum
+Claudia Schiffer
+Nico Rosberg
+Roger Federer
+Stan Wawrinka
+Jean-Claude Van Damme
+Stromae
+Charlotte Gainsbourg
+Marion Cotillard
+Zinedine Zidane
+Kylian Mbappe
+Thierry Henry
+Jean Reno
+Omar Sy
+Catherine Deneuve
+Juliette Binoche
+Mads Mikkelsen
+Susanne Bier
+Christian Eriksen
+Kasper Schmeichel
+Magnus Carlsen
+Erling Haaland
+Bjork
+Rosalia
+Shakira
+Julio Iglesias
+Iker Casillas
+Andres Iniesta
+Dolly Parton
+Keanu Reeves
+Nicolas Cage
+Willem Dafoe
+Pedro Pascal
+Dwayne Johnson
+Shaquille O'Neal
+Serena Williams
+Roger Moore
+Cher
+Celine Dion
+Pamela Anderson
+Arnold Schwarzenegger
+Jackie Chan
+Tom Hanks
+Meryl Streep
+Snoop Dogg
+Martha Stewart
+Steve Irwin
+Guy Fieri
+Fabio
+Nigella Lawson
+David Attenborough
+Jane Fonda
+Quentin Tarantino
+Martin Scorsese
+Lionel Messi
+Cristiano Ronaldo
